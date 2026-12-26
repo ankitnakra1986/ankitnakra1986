@@ -1,13 +1,9 @@
 # Ankit Nakra
+AI Product Leader & Founder. I build AI that does real operational work, with people keeping the final call.
 
-AI product & solutions leader. I embed with operators, turn messy workflows into working AI systems, and own demo-to-adoption  last mile in **health**, logistics, and field ops.
+- **[iecho-rag-chatbot](https://github.com/ankitnakra1986/iecho-rag-chatbot)**: Healthcare and agriculture RAG assistant on AWS Bedrock (with ASU CIC); 96% golden set match at ~1/6th estimated enterprise cost.
+- **AI calling assistant**: Hinglish phone agent that calls recipients to confirm deliveries, with fixed rules making the final verdict. [67s demo](https://youtu.be/8kgoLQnNNTs)
+- **[campaign-copilot](https://github.com/ankitnakra1986/campaign-copilot)**: Marketing email agent with trust checks, a legal gate, and a kill switch that keep go or no go human.
+- **[postresilience](https://github.com/ankitnakra1986/postresilience)**: Voice first disaster reporting for postal field staff, built at an AWS sponsored hackathon. [Live demo](https://postresilience.vercel.app)
 
-### Start here
-
-1. **[iecho-rag-chatbot](https://github.com/ankitnakra1986/iecho-rag-chatbot)** — Healthcare / agri RAG on AWS Bedrock. Product-owned with ASU CIC. 96% on golden set at ~1/6th enterprise cost (estimate). Honest case study (concept → beta, compliance before full scale).
-2. **[campaign-copilot](https://github.com/ankitnakra1986/campaign-copilot)** — Marketing email agent + human workflow (trust checks, legal gate, kill switch). Clickable prototype.
-3. **[postresilience](https://github.com/ankitnakra1986/postresilience)** — Voice-first multi-agent disaster response prototype for postal field staff, built at an AWS-sponsored hackathon. Invited to submit a funding proposal to the UPU Innovation Challenge 2026 (in progress). [Live demo](https://postresilience.vercel.app)
-
-Also: [userstory-ai](https://github.com/ankitnakra1986/userstory-ai) · [shiv-wealth](https://github.com/ankitnakra1986/shiv-wealth)
-
-[LinkedIn](https://www.linkedin.com/in/ankitnakra) · [Email](mailto:ankitnakra@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/ankitnakra) · [ankitnakra@gmail.com](mailto:ankitnakra@gmail.com)
