@@ -6,4 +6,6 @@ AI Product Leader & Founder. I build AI that does real operational work, with pe
 - **[campaign-copilot](https://github.com/ankitnakra1986/campaign-copilot)**: Marketing email agent with trust checks, a legal gate, and a kill switch that keep go or no go human.
 - **[postresilience](https://github.com/ankitnakra1986/postresilience)**: Voice first disaster reporting for postal field staff, built at an AWS sponsored hackathon. [Live demo](https://postresilience.vercel.app)
 
+<a href="https://youtu.be/8kgoLQnNNTs"><img src="https://img.youtube.com/vi/8kgoLQnNNTs/maxresdefault.jpg" alt="Watch the 67s AI calling assistant demo" width="320" /></a>
+
 [LinkedIn](https://www.linkedin.com/in/ankitnakra) · [ankitnakra@gmail.com](mailto:ankitnakra@gmail.com)
